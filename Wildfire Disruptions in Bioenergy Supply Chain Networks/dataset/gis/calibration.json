@@ -1,0 +1,94 @@
+{
+  "decisions": {
+    "MIN_BURN_HA": 100.0,
+    "EVENT_WINDOW": "month",
+    "WHP_CLASS_LOSS": {
+      "1": 0.1,
+      "2": 0.2,
+      "3": 0.4,
+      "4": 0.6,
+      "5": 0.8,
+      "6": 0.05,
+      "7": 0.0
+    },
+    "SITE_WINDOW_PX": 5,
+    "GAMMA_PERCENTILES": [
+      50,
+      75,
+      90
+    ]
+  },
+  "events": 273,
+  "years": [
+    1984,
+    2026
+  ],
+  "severity_definition": "S(u) = sum_i Ar_i alpha_i u_i (hazard-weighted area, km^2)",
+  "Gamma_km2": {
+    "L": 51.901894001293165,
+    "M": 150.26286418706115,
+    "H": 348.87883892857906
+  },
+  "v4_capacity_severity_diagnostic": {
+    "Gamma_Mg": {
+      "L": 130364.06851657126,
+      "M": 1105325.5780170807,
+      "H": 1324330.0487524178
+    },
+    "share_from": {
+      "county": 0.0007186353243162532,
+      "hub": 0.029223657460047067,
+      "plant": 0.9700577072156368
+    }
+  },
+  "S_km2_events": {
+    "median": 51.901894001293165,
+    "max": 1550.0445409876904
+  },
+  "p_evidence": {
+    "clusters_per_event_median": 2.0,
+    "share_events_le1_cluster": 0.47619047619047616,
+    "share_events_le2_clusters": 0.706959706959707,
+    "clusters_p90": 6.0
+  },
+  "delta_evidence": {
+    "share_events_all_clusters_within_delta0": 0.5897435897435898,
+    "share_events_all_clusters_within_delta1": 0.8864468864468864,
+    "share_events_all_clusters_within_delta2": 0.9633699633699634,
+    "share_events_all_clusters_within_delta3": 0.9963369963369964
+  },
+  "admissibility": [
+    {
+      "delta": 0,
+      "admissible_Gamma_L": 0.9409448818897638,
+      "admissible_Gamma_M": 0.9921259842519685,
+      "admissible_Gamma_H": 1.0
+    },
+    {
+      "delta": 1,
+      "admissible_Gamma_L": 0.003937007874015748,
+      "admissible_Gamma_M": 0.4763779527559055,
+      "admissible_Gamma_H": 0.9645669291338582
+    },
+    {
+      "delta": 2,
+      "admissible_Gamma_L": 0.0,
+      "admissible_Gamma_M": 0.0,
+      "admissible_Gamma_H": 0.2795275590551181
+    },
+    {
+      "delta": 3,
+      "admissible_Gamma_L": 0.0,
+      "admissible_Gamma_M": 0.0,
+      "admissible_Gamma_H": 0.01968503937007874
+    }
+  ],
+  "corridors_cut_median": {
+    "truck": 299.0,
+    "rail": 61.0
+  },
+  "corridors_cut_p90": {
+    "truck": 1805.2000000000023,
+    "rail": 500.6
+  }
+}
